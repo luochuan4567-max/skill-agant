@@ -35,3 +35,9 @@ analyze-video now defaults to reference-video learning rather than a paid advert
 Upstream snapshots are historical reference, not executable local instructions. Missing upstream paths include scripts/setup.sh, scripts/check-novoads-env.sh, shared/references/craft.md and shared model/caption/image-ad workflows, as well as the previously documented sibling skills. Do not treat them as installed. Active local entrypoints do not depend on those missing files. Optional routes must use capabilities actually present in the current session.
 
 example-skill and skill-template have moved to templates/ so they do not compete with active skills. Production defaults live in references/production-defaults.md. Static validation does not establish paid API availability, model quality, or actual platform performance.
+
+## Blender previs import (2026-12-09)
+
+- Source: [EL4CTEO/blender-skills v1.4.3](https://github.com/EL4CTEO/blender-skills/tree/6a3a46fe136f07a00f27ac961d6cb3762057e7a0), pinned to `6a3a46fe136f07a00f27ac961d6cb3762057e7a0`.
+- Imported core, scene setup, animation and the QA helper scripts that core calls. Original upstream skill text is in each `UPSTREAM.md`; active copies are adapted only for paths, routing and a local-first workflow. Scripts and references from upstream are unmodified. [MIT license](licenses/EL4CTEO-blender-skills-MIT.txt) is retained.
+- Other upstream skills, installers and plugins are not bundled. Blender itself is an external prerequisite. [Upstream test run](https://github.com/EL4CTEO/blender-skills/actions/runs/47897197036) does not certify a local Windows installation.

@@ -9,6 +9,7 @@
 | 小说剧情口播、新稿、改稿、审稿 | [novel-commentary](skills/novel-commentary/SKILL.md) | 原著依据、唯一主线、危机推进 |
 | 中文角色试音、对白配音 | [voicestudio-dubbing](skills/voicestudio-dubbing/SKILL.md) | 明确选用 VoiceStudio；先本地试音，再按镜配音 |
 | 小说/口播影视化分镜 | [cinematic-storyboard](skills/cinematic-storyboard/SKILL.md) | 人物表演、空间连续性、母版与制作难度 |
+| 白模搭景、摄影机关键帧、10 秒预演 | [Blender 白模预演](references/blender-previs.md) | 场景配置 + 动画，共用 Blender 底座；不默认生成正式成片 |
 | 母版局部修图 | [reference-image-edit](skills/reference-image-edit/SKILL.md) | 以当前原图为基准，执行指定变化 |
 | 视频内容读取 | [video](skills/video/SKILL.md) | 转写、关键帧、OCR、事实与时间轴 |
 | 优秀视频拆解学习 | [analyze-video](skills/analyze-video/SKILL.md) | 可复用结构、重点学习项、证据时间戳 |
@@ -21,12 +22,14 @@
 
 ## 目录与使用
 
-- `skills/<name>/SKILL.md`：10 个日常技能入口。
+- `skills/<name>/SKILL.md`：13 个日常技能入口。
 - `templates/`：示例和空白模板，不作为日常技能加载。
 - `references/`：共享制作默认值。
 - `scripts/validate_skills.py`：检查入口元数据、名称和本地链接。
 - 导入技能目录中的 `UPSTREAM.md`：保留的上游原始入口，仅供查阅。
 - `licenses/`：上游许可证。
+
+用 Codex 打开仓库根目录时，Blender 预演入口位于 [项目技能](.agents/skills/blender-previs/SKILL.md)。它只引用本仓库，不会安装 Blender 或开通外部服务。
 
 通过 GitHub 读取技能时，明确指定仓库和路径；本地使用时按客户端的技能安装方式配置。
 仅把仓库放在 GitHub 不会自动注册、安装或连接外部服务。

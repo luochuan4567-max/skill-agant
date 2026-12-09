@@ -7,6 +7,7 @@
 - 小说解说新稿、改稿、审稿：novel-commentary。
 - 明确选用 VoiceStudio 做角色试音或对白配音：voicestudio-dubbing；不默认加旁白。
 - 小说/口播影视分镜及连续性检查：cinematic-storyboard。
+- 明确要做 Blender 白模搭景、镜头关键帧或可运行预演：先读 [Blender 白模配置](references/blender-previs.md)，再按需加载 blender-core、blender-scene-setup 和 blender-animation。只要文字分镜时不要进入 Blender。
 - 当前参考图局部修改：reference-image-edit。
 - 视频事实、转写、OCR、时间轴：video。
 - 优秀视频拆解学习、提炼可复用结构：analyze-video。
