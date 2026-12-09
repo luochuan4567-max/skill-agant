@@ -5,6 +5,7 @@
 
 ## 路由
 - 小说解说新稿、改稿、审稿：novel-commentary。
+- 明确选用 VoiceStudio 做角色试音或对白配音：voicestudio-dubbing；不默认加旁白。
 - 小说/口播影视分镜及连续性检查：cinematic-storyboard。
 - 当前参考图局部修改：reference-image-edit。
 - 视频事实、转写、OCR、时间轴：video。
